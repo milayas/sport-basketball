@@ -1,0 +1,6 @@
+{
+  "name": "Courtline — Global Basketball Guide",
+  "description": "A minimal, editorial basketball website in Roman Urdu and English featuring top country filters (USA, China, Philippines, Canada), live search, famous players, teams, and official rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
